@@ -1,0 +1,7 @@
+@CallMe.API_HostAddress = http://localhost:5293
+
+GET {{CallMe.API_HostAddress}}/api/contacts
+
+Accept: application/json
+
+###

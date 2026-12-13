@@ -55,3 +55,8 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# Visual Studio (cache local e configurações por usuário)
+.vs/
+*.user
+*.suo

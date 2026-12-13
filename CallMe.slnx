@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CallMe.API/CallMe.API.csproj" />
+  <Project Path="CallMe.Application/CallMe.Application.csproj" />
+  <Project Path="CallMe.Domain/CallMe.Domain.csproj" />
+  <Project Path="CallMe.Infrastructure/CallMe.Infrastructure.csproj" />
+  <Project Path="CallMe.Tests/CallMe.Tests.csproj" />
+</Solution>
